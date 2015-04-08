@@ -1,5 +1,7 @@
 # Milestones / coarse planning
 
+> Planning replaces randomness with mistakes. (Albert Einstein)
+
 * Cache Generation
   * **26 April**
   * Stable generation of caches with all necessary data
